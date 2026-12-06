@@ -168,3 +168,17 @@ weeks:
         number: "2805"
         title: 나무 자르기
         assignedBy: sohyun
+  - week: 27
+    problems:
+      - platform: PGS
+        number: "17686"
+        title: "[3차] 파일명 정렬"
+        assignedBy: hayan
+      - platform: PGS
+        number: "12978"
+        title: 배달
+        assignedBy: tuchong
+      - platform: BOJ
+        number: "14501"
+        title: 퇴사
+        assignedBy: minji
