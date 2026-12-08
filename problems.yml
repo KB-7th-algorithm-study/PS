@@ -182,3 +182,17 @@ weeks:
         number: "14501"
         title: 퇴사
         assignedBy: minji
+  - week: 28
+    problems:
+      - platform: PGS
+        number: "148652"
+        title: "유사 칸토어 비트열"
+        assignedBy: yeongmok
+      - platform: BOJ
+        number: "11725"
+        title: "트리의 부모 찾기"
+        assignedBy: minju
+      - platform: PGS
+        number: "131130"
+        title: "혼자 놀기의 달인"
+        assignedBy: sejong
