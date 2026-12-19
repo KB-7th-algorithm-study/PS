@@ -196,3 +196,17 @@ weeks:
         number: "131130"
         title: "혼자 놀기의 달인"
         assignedBy: sejong
+  - week: 29
+    problems:
+      - platform: BOJ
+        number: "16956"
+        title: 늑대와 양
+        assignedBy: sohyun
+      - platform: PGS
+        number: "17687"
+        title: "[3차] n진수 게임"
+        assignedBy: tuchong
+      - platform: PGS
+        number: "132265"
+        title: 롤케이크 자르기
+        assignedBy: yeongjin
