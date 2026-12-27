@@ -210,3 +210,17 @@ weeks:
         number: "132265"
         title: 롤케이크 자르기
         assignedBy: yeongjin
+  - week: 30
+    problems:
+      - platform: PGS
+        number: "154538"
+        title: 숫자 변환하기
+        assignedBy: hayan
+      - platform: BOJ
+        number: "5568"
+        title: "카드 놓기"
+        assignedBy: minju
+      - platform: PGS
+        number: "389480"
+        title: 완전범죄
+        assignedBy: minji
